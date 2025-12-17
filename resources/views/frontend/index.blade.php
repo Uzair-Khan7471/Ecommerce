@@ -189,7 +189,7 @@
 					
 					<div class="row prod_1 mb-4 text-center">
 						<div class="col-md-12">
-							<h4 class="h_line mb-0">Special Offers</h4>
+							<h4 class="h_line mb-0">Deals Of The Month</h4>
 						</div>
 					</div>
 
@@ -299,16 +299,16 @@
                 </div>
 
                 <!-- PRODUCT TITLE, SIZE, PRICE -->
-                <div class="prod_2i2 pt-4 pb-4 ps-3 pe-3 clearfix">
+                <div class="prod_2i2 pt-4 pb-4 ps-3 pe-3 clearfix text-start">
 
                     <h6>
-                        <a href="{{ route('detail', $product->id) }}">
+                        <a href="{{ route('detail', $product->id) }}" class="fs-5">
                             {{ $product->name }}
                         </a>
                     </h6>
 
                     <h6 class="font_13">
-                        <a class="col_light" href="{{ route('detail', $product->id) }}">
+                        <a class="col_light fs-6" href="{{ route('detail', $product->id) }}">
                             {{ $product->item_size }}
                         </a>
                     </h6>
@@ -327,8 +327,8 @@
                 </div>
 
                 <!-- ITEM NUMBER LABEL -->
-                <div class="prod_2i3 clearfix position-absolute w-100">
-                    <h6 class="bg_yell d-inline-block pt-1 pb-1 font_13 text-white ps-3 pe-3">
+                <div class="prod_2i3 clearfix position-absolute w-100 text-start">
+                    <h6 class="bg_yell d-inline-block pt-2 pb-2 font_14 text-white ps-3 pe-3">
                         {{ $product->item_number }}
                     </h6>
                 </div>

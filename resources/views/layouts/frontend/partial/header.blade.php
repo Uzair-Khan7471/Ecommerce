@@ -137,7 +137,7 @@
 
                 </ul>
                 <div class="ms-auto">
-                    <a class="btn bg_yell text-white" href="contact.html">Request Quote</a>
+                    <a class="btn bg_yell text-white" href="contact.html">Sales Flyer</a>
                 </div>
             </div>
         </div>
