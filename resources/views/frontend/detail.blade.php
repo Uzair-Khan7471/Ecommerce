@@ -272,7 +272,7 @@ $usStates = [
                 </div>
                 <div class="col-md-7">
                     <div class="detail_1r">
-                        <h6 class="d-inline-block bg_yell text-white font_12 ps-3 pe-3 pt-2 pb-2 rounded-1">XYZ600</h6>
+                        <h6 class="d-inline-block bg_yell text-white font_12 ps-3 pe-3 pt-2 pb-2 rounded-1">{{ $product->item_number }}</h6>
                         <h4 class="mt-2">{{ $product->name }}</h4>
                         <div class="container my-3">
                             <div class="row text-center border">
@@ -387,7 +387,7 @@ $usStates = [
                                 <div class="col-12 col-md-6">
                                     <a href="#" class="d-block position-relative rounded-2 overflow-hidden quotationBtn"
                                         data-bs-toggle="modal" data-bs-target="#quotationModal" data-modal-title="Quotation"
-                                        style="height:150px; background:url('{{ asset('User/img/request.jpeg') }}') center/cover no-repeat;">
+                                        style="height:150px; background:url('{{ asset('User/img/request_quote.jpeg') }}') center/cover no-repeat;">
                                         <span class="position-absolute top-0 start-0 m-3 text-white fw-bold"
                                             style="text-shadow:0 1px 2px rgba(0,0,0,.5);">
                                             Request Quotation
@@ -464,15 +464,14 @@ $usStates = [
                                                             @php $firstRow = $tab->rows->first(); @endphp
                                                             <div class="table-responsive">
                                                                 <table class="table table-bordered mb-0">
-                                                                    <thead class="table-light">
+                                                                    <tbody>
                                                                         <tr>
-                                                                            <th scope="col">{{ $firstRow->label }}</th>
+                                                                            <th scope="row">{{ $firstRow->label }}</th>
                                                                             @foreach($firstRow->cells as $cell)
-                                                                                <th scope="col">{{ $cell->value }}</th>
+                                                                                <td scope="col">{{ $cell->value }}</td>
                                                                             @endforeach
                                                                         </tr>
-                                                                    </thead>
-                                                                    <tbody>
+
                                                                         @foreach($tab->rows->slice(1) as $row)
                                                                             <tr>
                                                                                 <th scope="row">{{ $row->label }}</th>

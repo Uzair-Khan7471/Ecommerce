@@ -221,24 +221,35 @@
 													@endif
 												</div>
 
-												<h6 class="mt-3 font_14 text-center">
+												<h6 class="mt-3 font_14 fs-5 text-start">
 													<a href="{{ route('detail', $product->id) }}">
 														{{ $product->name }}
 													</a>
 												</h6>
 
+												 <h6 class="font_13 text-start">
+                        <a class="col_light fs-6" href="{{ route('detail', $product->id) }}">
+                            {{ $product->item_size }}
+                        </a>
+                    </h6>
+
 												<!-- PRICE SECTION -->
-												<div class="text-center mt-2 mb-3">
+												<div class="text-center mt-3 mb-3">
 													<span class="text-decoration-line-through text-muted">
 														${{ number_format($product->special_price_before, 2) }}
-													</span>
-													<span class="mx-2">→</span>
-													<span class="text-success fw-bold">
+													</span> <br>
+													<!-- <span class="mx-2">→</span> -->
+													<span class="fw-bold fs-5 bulb-text text_color">
 														${{ number_format($product->special_price_after, 2) }}
 													</span>
 												</div>
 
 											</div>
+											<div class="prod_2i3 clearfix position-absolute w-100 text-start">
+				<h6 class="bg_yell d-inline-block pt-2 pb-2 font_14 text-white ps-3 pe-3">
+					{{ $product->item_number }}
+				</h6>
+			</div>
 										</div>
 										@endforeach
 
@@ -340,6 +351,8 @@
 
 </div>
 </div>
+
+
 <div class="container my-5" id="new-arrival">
 
     <div class="promo-banner">
@@ -415,8 +428,6 @@
         </div>
     </div>
 </div>
-
-
 
 
 	<section id="testimonials" class="pt-4 pb-5 bg-light">
@@ -500,8 +511,8 @@
 		</div>
 	</section>
 
-	<section id="features" class="pt-4 pb-4 bg-light">
-		<div class="container-xl">
+	<section id="features" class="py-5">
+		<div class="container-fluid">
 			<div class="row justify-content-between text-center">
 				<div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0">
 					<span class="d-inline-block fs-1 mb-2"><i class="fa fa-truck"></i></span>
