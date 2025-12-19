@@ -31,8 +31,13 @@
     <div class="about_pg_1r">
 	 <h3>OUR STORY</h3>
 	 <p class="mt-3 fs-6">Inkwell Impressions is your go-to source for imprinted promotional products, offering the best quality at the lowest prices.</p>
-	 <p class="mt-3 fs-6">Client satisfaction is our primary focus. Your order is managed with care, regardless of size. Our in-house production facility allows us to closely oversee every step, ensuring strict quality assurance. Recognizing that cost is a critical factor, we are committed to delivering the highest-quality product at the most competitive price.</p>
-	 <p class="mt-3 fs-6">Get domestic quotes within one hour during business hours—we respond quickly and efficiently.</p>
+	 <p class="mt-3 fs-6"><span class="fw-bold">Client satisfaction is our primary focus.</span> Your order is managed with care, regardless of size. Our <span class="fw-bold">in-house production facility</span> allows us to closely oversee every step, ensuring strict quality assurance. Recognizing that cost is a critical factor, we are committed to delivering the highest-quality product at the most competitive price.</p>
+	 <p class="mt-3 fs-6"><span class="fw-bold">Quality You Can Trust:</span> We oversee production <span class="fw-bold">in our in-house print</span> shop for quality assurance on every single order.</p>
+	 <p class="mt-3 fs-6"><span class="fw-bold">Price Guarantee:</span> We work hard to bring you the <span class="fw-bold">best price</span> for a top-tier product.</p>
+	 <p class="mt-3 fs-6"><span class="fw-bold">Fast Communication:</span> Get domestic quotes within <span class="fw-bold">one hour</span> during business hours—we respond quickly and efficiently.</p>
+	 <p class="mt-3 fs-6"><span class="fw-bold">Custom Options: Design your perfect bag</span> or modify one of ours with our Custom Program. We also offer a new custom overseas program for added savings and flexibility. Quotes for custom work are typically provided within 24 hours.</p>
+	 <p class="mt-3 fs-6"><span class="fw-bold">Free Rush Service:</span> Take advantage of our <span class="fw-bold">24-hour rush service at no cost</span> (when available).</p>
+	 <p class="mt-3 fs-6">We’re proud of our superior service, as proven by our consecutive <span class="fw-bold">A+ ratings with SAGE and 5 STARS with ASI!</span></p>
 	 
 	</div>
    </div>
@@ -40,7 +45,7 @@
  </div>
 </section>
 
-<section id="spec" class="pt-4 pb-5 bg-light">
+<!-- <section id="spec" class="pt-4 pb-5 bg-light">
  <div class="container-xl">
    <div class="row prod_1 mb-4 text-center">
      <div class="col-md-12">
@@ -72,44 +77,9 @@
 	 </div>
   </div>
  </div>
-</section>
+</section> -->
 
 
-
-<section id="subs" class="pt-5 pb-5 bg_blue">
- <div class="container-xl">
-  <div class="row subs_1">
-    <div class="col-md-6">
-	 <div class="subs_1l">
-	  <span class="d-inline-block col_yell font_50 float-start me-3"><i class="fa fa-envelope-o"></i></span>
-	  <h4 class="text-white">Newsletter & Get Updates</h4>
-	  <p class="mb-0 text-light">Sign up for our newsletter to get up-to-date from us</p>
-	 </div>
-	</div>
-	<div class="col-md-6">
-	 <div class="subs_1r">
-	   <div class="input-group p-2">
-				<input type="text" class="form-control border-0 bg-transparent" placeholder="Enter Your Email">
-				<span class="input-group-btn">
-					<button class="btn btn-primary bg_yell border-0 fs-6" type="button">
-						SUBSCRIBE </button>
-				</span>
-		</div>
-	 </div>
-	</div>
-  </div>
- </div>
-</section>
-
-<section id="footer_b" class="bg_blue">
- <div class="container-xl">
-  <div class="row footer_b1 text-center">
-   <div class="col-md-12">
-     <p class="mb-0 text-light">© 2013 Your Website Name. All Rights Reserved | Design by <a class="col_yell fw-bold" href="http://www.templateonweb.com">TemplateOnWeb</a></p>
-   </div>   
-  </div>
- </div>
-</section>
 
 
 	<script>

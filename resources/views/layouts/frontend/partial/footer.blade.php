@@ -1,6 +1,6 @@
-	<section id="footer" class="pt-4 pb-4 bg_light">
+	<section id="footer" class="py-5 bg_light">
 		<div class="container-xl">
-			<div class="row footer_1">
+			<div class="row footer_1 justify-content-between">
 				<div class="col-md-4">
 					<div class="footer_1i">
 						<h3><a class="col_dark" href="index.html"><i class="fa fa-shopping-basket col_yell"></i> Eco
@@ -25,18 +25,6 @@
 							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Product Recalls</a></h6>
 							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Accessibility</a></h6>
 							<h6 class="font_14 fw-normal mb-0 col-md-12 col-6"><a href="#">Contact Us</a></h6>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-2">
-					<div class="footer_1i">
-						<h5 class="fs-6 mb-4">QUICK LINKS</h5>
-						<div class="row">
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Return Policy</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Terms Of Use</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Security</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Privacy</a></h6>
-							<h6 class="font_14 fw-normal mb-0 col-md-12 col-6"><a href="#">Store Pickup</a></h6>
 						</div>
 					</div>
 				</div>

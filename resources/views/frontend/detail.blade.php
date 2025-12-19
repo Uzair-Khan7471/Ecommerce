@@ -348,7 +348,7 @@ $usStates = [
                                                                         {{-- Table Body: All Rows except First --}}
                                                                         <tbody>
                                                                             @foreach($tab->rows->slice(1) as $rowIndex => $row)
-                                                                                <tr class="pricing-row {{ $rowIndex >= 1 ? 'd-none extra-row' : '' }}"
+                                                                                <tr class="pricing-row {{ $rowIndex >= 3 ? 'd-none extra-row' : '' }}"
                                                                                     data-tab="{{ $tab->id }}">
                                                                                     <th scope="row">{{ $row->label }}</th>
                                                                                     @foreach($row->cells as $cell)
@@ -360,7 +360,7 @@ $usStates = [
 
                                                                     @endif
                                                                 </table>
-                                                                @if($tab->rows->count() > 1)
+                                                                @if($tab->rows->count() > 3)
                                                                     <div class="text-center mt-3">
                                                                         <button class="btn show-more-btn"
                                                                             data-tab="{{ $tab->id }}">
@@ -463,18 +463,18 @@ $usStates = [
                                                         @if($tab->rows && $tab->rows->count() > 0)
                                                             @php $firstRow = $tab->rows->first(); @endphp
                                                             <div class="table-responsive">
-                                                                <table class="table table-bordered mb-0">
+                                                                <table class="table mb-0">
                                                                     <tbody>
-                                                                        <tr>
-                                                                            <th scope="row">{{ $firstRow->label }}</th>
+                                                                        <tr class="bottom-tabs-border">
+                                                                            <th scope="row" style="background-color:#cedaff;bottom-border:1px solid black;">{{ $firstRow->label }}</th>
                                                                             @foreach($firstRow->cells as $cell)
                                                                                 <td scope="col">{{ $cell->value }}</td>
                                                                             @endforeach
                                                                         </tr>
 
                                                                         @foreach($tab->rows->slice(1) as $row)
-                                                                            <tr>
-                                                                                <th scope="row">{{ $row->label }}</th>
+                                                                            <tr class="bottom-tabs-border">
+                                                                                <th scope="row" style="background-color:#cedaff;bottom-border:1px solid;">{{ $row->label }}</th>
                                                                                 @foreach($row->cells as $cell)
                                                                                     <td>{{ $cell->value }}</td>
                                                                                 @endforeach

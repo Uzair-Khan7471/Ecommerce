@@ -48,11 +48,10 @@
 	</div>
 	</section> -->
 
-	<div class="container py-4">
+	<!-- <div class="container py-4">
 		<div class="accordion-row">
 			<a class="acc-item" href="#">
 				<img class="acc-img" src="{{ asset('User/img/Bags.jpeg') }}" alt="Wireless Headphones">
-
 
 				<div class="acc-overlay">
 					<div>
@@ -93,8 +92,53 @@
 				</div>
 			</a>
 		</div>
-	</div>
-	<section id="categories-swiper" class="pt-2 pb-2 bg-light">
+	</div> -->
+
+	<section id="center" class="center_home">
+ <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2" class="" aria-current="true"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{{ asset('User/img/3.jpg') }}" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Smart Watch</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="{{ asset('User/img/4.jpg') }}" class="d-block w-100" alt="...">
+       <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Smart Phone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="{{ asset('User/img/5.jpg') }}" class="d-block w-100" alt="...">
+       <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+
+	<!-- <section id="categories-swiper" class="pt-2 pb-2 bg-light">
 		<div class="container-xl position-relative">
 
 			<div class="d-flex align-items-center justify-content-between mb-2">
@@ -178,7 +222,7 @@
 				</button>
 			</div>
 		</div>
-	</section>
+	</section> -->
 
 
 <section id="deal" class="pt-4 bg-light">
@@ -236,11 +280,11 @@
 												<!-- PRICE SECTION -->
 												<div class="text-center mt-3 mb-3">
 													<span class="text-decoration-line-through text-muted">
-														${{ number_format($product->special_price_before, 2) }}
+														Was ${{ number_format($product->special_price_before, 2) }}
 													</span> <br>
 													<!-- <span class="mx-2">→</span> -->
-													<span class="fw-bold fs-5 bulb-text text_color">
-														${{ number_format($product->special_price_after, 2) }}
+													<span class="fw-bold fs-5 bulb-text text-danger">
+														Now ${{ number_format($product->special_price_after, 2) }}
 													</span>
 												</div>
 
@@ -431,82 +475,100 @@
 
 
 	<section id="testimonials" class="pt-4 pb-5 bg-light">
-		<div class="container-xl">
+		<div class="container-xl position-relative">
 			<div class="row prod_1 mb-4 text-center">
 				<div class="col-md-12">
 					<h4 class="h_line mb-0">Client Feedback</h4>
 				</div>
 			</div>
-			<div class="row justify-content-center">
-				<div class="col-md-8 col-lg-4">
-					<div class="testimonial-card p-4">
-						<h5 class="mb-2 fw-bold">Great Product</h5>
-						<p class="mb-0">Great service and good quality product and it helped my wife osteoarthritis on
-							her knees and hips and myself for arthritis. We have asked our doctor before we used it he
-							said it is fine because we are on other medications.</p>
+
+			<div class="swiper testimonials-swiper">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<div class="testimonial-card p-4" style="height:290px;">
+							<h5 class="mb-2 fw-bold">Great Product</h5>
+							<p class="mb-0">The product truly exceeded all my expectations. It's rare to find an item that is so perfectly designed for its purpose, and I can confidently say this is a game-changer. I highly recommend it to anyone looking for tote bags durability and reliability. </p>
+						</div>
+						<div class="d-flex align-items-center mt-4">
+							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<div class="flex-grow-1">
+								<h6 class="mb-0 fw-bold">George Gardner</h6>
+								<div class="mt-1 text-warning">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+						</div>
 					</div>
-					<div class="d-flex align-items-center mt-4">
-						<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar"
-						>
-						<div class="flex-grow-1">
-							<h6 class="mb-0 fw-bold">Adam Stoung</h6>
-							<small class="text-muted">Furniture Designer</small>
-							<div class="mt-1 text-warning">
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
+
+					<div class="swiper-slide">
+						<div class="testimonial-card p-4" style="height:290px;">
+							<h5 class="mb-2 fw-bold">Great Service</h5>
+							<p class="mb-0">The customer service team deserves a standing ovation. I had a small query regarding setup, and the representative I spoke with was exceptionally knowledgeable, friendly, and patient. They resolved my issue within minutes, going above and beyond to ensure I was completely satisfied. Their prompt, professional, and genuinely helpful attitude made the entire purchase experience smooth and stress-free. Outstanding support is hard to come by, and this company has mastered it.</p>
+						</div>
+						<div class="d-flex align-items-center mt-4">
+							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<div class="flex-grow-1">
+								<h6 class="mb-0 fw-bold">Lisa Brownie</h6>
+								<div class="mt-1 text-warning">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="swiper-slide">
+						<div class="testimonial-card p-4" style="height:290px;">
+							<h5 class="mb-2 fw-bold">Good Quality</h5>
+							<p class="mb-0">The build quality of this item is exceptional. It is clearly constructed from premium, durable materials that feel solid and long-lasting. There are no flimsy components or cheap shortcuts taken—this product is built to endure. The craftsmanship is evident in every detail, assuring me that this was a wise, long-term investment. The value you receive for this level of quality is unmatched.</p>
+						</div>
+						<div class="d-flex align-items-center mt-4">
+							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<div class="flex-grow-1">
+								<h6 class="mb-0 fw-bold">Alex Smith</h6>
+								<div class="mt-1 text-warning">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="swiper-slide">
+						<div class="testimonial-card p-4" style="height:290px;">
+							<h5 class="mb-2 fw-bold">Commitment</h5>
+							<p class="mb-0">We recently received our order, and I felt compelled to share how impressed we are with the entire delivery process. In an industry where timelines often slip, Inkwell Impressions demonstrated remarkable commitment to their delivery promise.</p>
+						</div>
+						<div class="d-flex align-items-center mt-4">
+							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<div class="flex-grow-1">
+								<h6 class="mb-0 fw-bold">John Kelly</h6>
+								<div class="mt-1 text-warning">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
 							</div>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-8 col-lg-4">
-					<div class="testimonial-card p-4">
-						<h5 class="mb-2 fw-bold">Great Product</h5>
-						<p class="mb-0">Great service and good quality product and it helped my wife osteoarthritis on
-							her knees and hips and myself for arthritis. We have asked our doctor before we used it he
-							said it is fine because we are on other medications.</p>
-					</div>
-					<div class="d-flex align-items-center mt-4">
-						<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar"
-						>
-						<div class="flex-grow-1">
-							<h6 class="mb-0 fw-bold">Adam Stoung</h6>
-							<small class="text-muted">Furniture Designer</small>
-							<div class="mt-1 text-warning">
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-8 col-lg-4">
-					<div class="testimonial-card p-4">
-						<h5 class="mb-2 fw-bold">Great Product</h5>
-						<p class="mb-0">Great service and good quality product and it helped my wife osteoarthritis on
-							her knees and hips and myself for arthritis. We have asked our doctor before we used it he
-							said it is fine because we are on other medications.</p>
-					</div>
-					<div class="d-flex align-items-center mt-4">
-						<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar"
-						>
-						<div class="flex-grow-1">
-							<h6 class="mb-0 fw-bold">Adam Stoung</h6>
-							<small class="text-muted">Furniture Designer</small>
-							<div class="mt-1 text-warning">
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-								<i class="fa fa-star"></i>
-							</div>
-						</div>
-					</div>
-				</div>
+
+				<div class="swiper-pagination d-md-none"></div>
+				<div class="swiper-button-prev d-none d-md-flex"></div>
+				<div class="swiper-button-next d-none d-md-flex"></div>
 			</div>
 		</div>
 	</section>
@@ -631,6 +693,28 @@
 				});
 			});
 		});
-	</script>
 
+		document.addEventListener('DOMContentLoaded', function () {
+			var el = document.querySelector('#testimonials .testimonials-swiper');
+			if (!el || typeof Swiper === 'undefined') return;
+			new Swiper(el, {
+				loop: true,
+				spaceBetween: 24,
+				slidesPerView: 1,
+				pagination: {
+					el: '#testimonials .swiper-pagination',
+					clickable: true
+				},
+				navigation: {
+					nextEl: '#testimonials .swiper-button-next',
+					prevEl: '#testimonials .swiper-button-prev'
+				},
+				breakpoints: {
+					768: { slidesPerView: 2 },
+					992: { slidesPerView: 3 }
+				}
+			});
+		});
+	</script>
+</section>
 @endsection

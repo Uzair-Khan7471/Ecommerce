@@ -482,7 +482,7 @@ Licence: <a href="https://www.templateonweb.com/license">Website Template Licenc
     }
 
 .bulb-text {
-  animation: fadeBulb 1.5s ease-in-out infinite alternate;
+  animation: fadeBulb 0.8s ease-in-out infinite alternate;
 }
 
 @keyframes fadeBulb {
@@ -497,3 +497,4 @@ Licence: <a href="https://www.templateonweb.com/license">Website Template Licenc
 .text_color{
     color: #252062;
 }
+

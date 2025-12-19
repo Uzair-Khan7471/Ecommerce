@@ -107,6 +107,9 @@
 		</div>
 		</div>
 		   <div class="prod_2i2 pt-4 pb-4 ps-3 pe-3 bg-white clearfix">
+		<div class="text-center">
+			<h6 class="bg_yell d-inline-block pt-1 pb-1 font_13 text-white ps-3 pe-3 text-center">{{ $product->item_size }}</h6>
+		</div>
 		<h6 class="mt-2 fs-5"><a href="{{ route('detail', $product->id) }}">{{ $product->name }}</a></h6>
 		<h6 class="font_13 fs-6"><a class="col_light" href="{{ route('detail', $product->id) }}">{{ Str::limit($product->description, 50) }}</a></h6>
 		
