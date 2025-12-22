@@ -67,7 +67,7 @@
 <section id="header" class="bg_light">
     <nav class="navbar navbar-expand-md navbar-light pt-0 pb-0" id="navbar_sticky">
         <div class="container-fluid">
-            <a class="col_dark navbar-brand" href="index.html"><img src="img/logo.png" alt="" srcset=""
+            <a class="col_dark navbar-brand" href="{{ route('home') }}"><img src="img/logo.png" alt="" srcset=""
                     width="160px"></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
@@ -89,7 +89,7 @@
                                     </a>
 
                                     @if($cat->subcategories->count() > 0)
-                                        <ul class="dropdown-menu">
+                                        <ul class="dropdown-menu p-0">
                                             @foreach($cat->subcategories as $sub)
                                                 <li>
                                                     <a class="dropdown-item"
@@ -109,6 +109,8 @@
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="{{ route('home') }}">Home</a>
                     </li>
+
+                     
                     <li class="nav-item">
                         <a class="nav-link" href="{{ route('about') }}">About</a>
                     </li>
@@ -124,6 +126,15 @@
                         </a>
                     </li>
 
+                    <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Info
+          </a>
+          <ul class="dropdown-menu drop_2 drop_cat" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="{{ route('terms') }}"><i class="fa fa-caret-right me-1 col_yell"></i> Terms & Condition</a></li>
+            <li><a class="dropdown-item border-0" href="detail.html"><i class="fa fa-caret-right me-1 col_yell"></i>Credit Card Form</a></li>
+          </ul>
+        </li>
 
                     <li class="nav-item">
                         <a class="nav-link" href="{{ route('contact') }}">Contact</a>

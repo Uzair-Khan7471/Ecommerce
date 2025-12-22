@@ -100,31 +100,84 @@
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2" class="" aria-current="true"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="6" aria-label="Slide 7"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="7" aria-label="Slide 8"></button>
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="{{ asset('User/img/Bags.jpeg') }}" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-md-block">
+      <img src="{{ asset('User/img/Blankets_with_bgc.png') }}" class="d-block w-100" alt="...">
+      <!-- <div class="carousel-caption d-md-block">
          <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Smart Watch</span></h1>
 		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
 		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
-      </div>
+      </div> -->
     </div>
     <div class="carousel-item">
-      <img src="{{ asset('User/img/4.jpg') }}" class="d-block w-100" alt="...">
-       <div class="carousel-caption d-md-block">
+      <img src="{{ asset('User/img/Bags_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
          <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Smart Phone</span></h1>
 		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
 		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
-      </div>
+      </div> -->
     </div>
     <div class="carousel-item">
-      <img src="{{ asset('User/img/5.jpg') }}" class="d-block w-100" alt="...">
-       <div class="carousel-caption d-md-block">
+      <img src="{{ asset('User/img/Aprons_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
          <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
 		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
 		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
-      </div>
+      </div> -->
+    </div>
+	    <div class="carousel-item">
+      <img src="{{ asset('User/img/Fast_Shipping_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div> -->
+    </div>
+	    <div class="carousel-item">
+      <img src="{{ asset('User/img/Drawstring_Bags_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div> -->
+    </div>
+	 <div class="carousel-item">
+      <img src="{{ asset('User/img/Custom_Orders_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div> -->
+    </div>
+		 <div class="carousel-item">
+      <img src="{{ asset('User/img/Messenger_bags_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div> -->
+    </div>
+		 <div class="carousel-item">
+      <img src="{{ asset('User/img/Laundry_Bags_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div> -->
+    </div>
+		 <div class="carousel-item">
+      <img src="{{ asset('User/img/Wine_Bags_with_bgc.png') }}" class="d-block w-100" alt="...">
+       <!-- <div class="carousel-caption d-md-block">
+         <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Headphone</span></h1>
+		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
+		 <h6 class="text-uppercase mt-4 mb-0"><a class="button" href="#">SHOP NOW</a></h6>
+      </div> -->
     </div>
   </div>
   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
@@ -225,7 +278,7 @@
 	</section> -->
 
 
-<section id="deal" class="pt-4 bg-light">
+<section id="deal" class="pt-4 bg-light mt-5">
 	<div class="container-fluid">
 		<div class="row deal_1">
 			<div class="col-md-12">
@@ -404,10 +457,11 @@
 
             <!-- Text Content (optional: use first product for title) -->
             <div class="col-md-7">
-                <div class="promo-subtitle mb-2">New Arrival</div>
-                <h1 class="promo-title mb-3">{{ $newProducts->first()->name ?? 'Feel-Good Shopping' }}</h1>
-                <p class="promo-text mb-4">
-                    Discover our latest products...
+                <div class="promo-subtitle mb-2 bulb-text fs-4 fw-bold">Newly Arrival</div>
+                <h1 class="promo-title mb-3">Styles You’ve Been Waiting For.</h1>
+                <!-- <h1 class="promo-title mb-3">{{ $newProducts->first()->name ?? 'Feel-Good Shopping' }}</h1> -->
+                <p class="promo-text mb-4 fs-5">
+                    Explore the latest
                 </p>
             </div>
 
