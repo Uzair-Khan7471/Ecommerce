@@ -103,7 +103,7 @@
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="{{ asset('User/img/3.jpg') }}" class="d-block w-100" alt="...">
+      <img src="{{ asset('User/img/Bags.jpeg') }}" class="d-block w-100" alt="...">
       <div class="carousel-caption d-md-block">
          <h1 class="text-white fw-normal font_50 text-uppercase">Top Deal Today ! <br> <span class="fw-bold">Smart Watch</span></h1>
 		 <p class="fs-6 mt-4">Get up to <span class="col_yell fw-bold">50%</span> off Today Only</p>
@@ -490,7 +490,7 @@
 							<p class="mb-0">The product truly exceeded all my expectations. It's rare to find an item that is so perfectly designed for its purpose, and I can confidently say this is a game-changer. I highly recommend it to anyone looking for tote bags durability and reliability. </p>
 						</div>
 						<div class="d-flex align-items-center mt-4">
-							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<img src="{{ asset('User/img/George.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
 							<div class="flex-grow-1">
 								<h6 class="mb-0 fw-bold">George Gardner</h6>
 								<div class="mt-1 text-warning">
@@ -510,7 +510,7 @@
 							<p class="mb-0">The customer service team deserves a standing ovation. I had a small query regarding setup, and the representative I spoke with was exceptionally knowledgeable, friendly, and patient. They resolved my issue within minutes, going above and beyond to ensure I was completely satisfied. Their prompt, professional, and genuinely helpful attitude made the entire purchase experience smooth and stress-free. Outstanding support is hard to come by, and this company has mastered it.</p>
 						</div>
 						<div class="d-flex align-items-center mt-4">
-							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<img src="{{ asset('User/img/Lisa.webp') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
 							<div class="flex-grow-1">
 								<h6 class="mb-0 fw-bold">Lisa Brownie</h6>
 								<div class="mt-1 text-warning">
@@ -530,7 +530,7 @@
 							<p class="mb-0">The build quality of this item is exceptional. It is clearly constructed from premium, durable materials that feel solid and long-lasting. There are no flimsy components or cheap shortcuts taken—this product is built to endure. The craftsmanship is evident in every detail, assuring me that this was a wise, long-term investment. The value you receive for this level of quality is unmatched.</p>
 						</div>
 						<div class="d-flex align-items-center mt-4">
-							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<img src="{{ asset('User/img/Alex.webp') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
 							<div class="flex-grow-1">
 								<h6 class="mb-0 fw-bold">Alex Smith</h6>
 								<div class="mt-1 text-warning">
@@ -551,7 +551,7 @@
 							<p class="mb-0">We recently received our order, and I felt compelled to share how impressed we are with the entire delivery process. In an industry where timelines often slip, Inkwell Impressions demonstrated remarkable commitment to their delivery promise.</p>
 						</div>
 						<div class="d-flex align-items-center mt-4">
-							<img src="{{ asset('User/img/author-1.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<img src="{{ asset('User/img/John.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
 							<div class="flex-grow-1">
 								<h6 class="mb-0 fw-bold">John Kelly</h6>
 								<div class="mt-1 text-warning">
@@ -579,22 +579,22 @@
 				<div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0">
 					<span class="d-inline-block fs-1 mb-2"><i class="fa fa-truck"></i></span>
 					<h6 class="mb-1">Ship Worldwide</h6>
-					<p class="mb-0 text-muted font_14">Lorem ipsum det, consec tetur adipis cing elit duis nec quality</p>
+					<p class="mb-0 text-muted font_14">"We offer reliable international shipping to bring our products directly to your doorstep, no matter where you are."</p>
 				</div>
 				<div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0">
 					<span class="d-inline-block fs-1 mb-2"><i class="fa fa-certificate"></i></span>
 					<h6 class="mb-1">Premium Quality</h6>
-					<p class="mb-0 text-muted font_14">Lorem ipsum det, consec tetur adipis cing elit duis nec quality</p>
+					<p class="mb-0 text-muted font_14">"We are committed to premium quality, ensuring that every piece is crafted with meticulous attention to detail and the finest materials."</p>
 				</div>
 				<div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0">
 					<span class="d-inline-block fs-1 mb-2"><i class="fa fa-life-ring"></i></span>
 					<h6 class="mb-1">Quick Support</h6>
-					<p class="mb-0 text-muted font_14">Lorem ipsum det, consec tetur adipis cing elit duis nec quality</p>
+					<p class="mb-0 text-muted font_14">"Our dedicated team is on standby to provide quick support and ensure your business never misses a beat."</p>
 				</div>
 				<div class="col-12 col-md-6 col-lg-3">
 					<span class="d-inline-block fs-1 mb-2"><i class="fa fa-credit-card"></i></span>
 					<h6 class="mb-1">Secure Payment</h6>
-					<p class="mb-0 text-muted font_14">Lorem ipsum det, consec tetur adipis cing elit duis nec quality</p>
+					<p class="mb-0 text-muted font_14">"We prioritize your privacy by ensuring every purchase is processed through a fully secure and verified payment gateway."</p>
 				</div>
 			</div>
 		</div>

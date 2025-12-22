@@ -22,7 +22,7 @@
     <div class="about_pg_1l">
 	  <div class="grid clearfix">
 			  <figure class="effect-jazz mb-0">
-				<a href="#"><img src="img/52.jpg" class="w-100" alt="abc"></a>
+				<a href="#"><img src="{{ asset('User/img/About.jpeg') }}" class="w-100" alt="abc"></a>
 			  </figure>
 		  </div>
 	</div>
@@ -38,7 +38,34 @@
 	 <p class="mt-3 fs-6"><span class="fw-bold">Custom Options: Design your perfect bag</span> or modify one of ours with our Custom Program. We also offer a new custom overseas program for added savings and flexibility. Quotes for custom work are typically provided within 24 hours.</p>
 	 <p class="mt-3 fs-6"><span class="fw-bold">Free Rush Service:</span> Take advantage of our <span class="fw-bold">24-hour rush service at no cost</span> (when available).</p>
 	 <p class="mt-3 fs-6">We’re proud of our superior service, as proven by our consecutive <span class="fw-bold">A+ ratings with SAGE and 5 STARS with ASI!</span></p>
-	 
+	 <hr>
+	 <div class="about_pg_1ri row mt-4 mb-5">
+	  <div class="col-md-3 col-3">
+	   <div class="about_pg_1ri1">
+	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-file-archive-o"></i></span> -->
+		 <h3 class="mb-0">886+ <br> <span class="font_14 col_light span_2">Projects</span></h3>
+	   </div>
+	  </div>
+	  <div class="col-md-3 col-3">
+	   <div class="about_pg_1ri1">
+	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-money"></i></span> -->
+		 <h3 class="mb-0">799+ <br> <span class="font_14 col_light span_2">Customers</span></h3>
+	   </div>
+	  </div>
+	  <div class="col-md-3 col-3">
+	   <div class="about_pg_1ri1">
+	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-trophy"></i></span> -->
+		 <h3 class="mb-0">100+ <br> <span class="font_14 col_light span_2">Products</span></h3>
+	   </div>
+	  </div>
+	  
+	  <div class="col-md-3 col-3">
+	   <div class="about_pg_1ri1">
+	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-trophy"></i></span> -->
+		 <h3 class="mb-0">75+ <br> <span class="font_14 col_light span_2">Employees</span></h3>
+	   </div>
+	  </div>
+	 </div>
 	</div>
    </div>
   </div>

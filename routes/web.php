@@ -98,6 +98,8 @@ Route::post('/products/{id}/popular-toggle', [ProductController::class, 'toggleP
 
 Route::get('/About', [HomeController::class, 'about'])->name('about');
 
+Route::get('/Terms', [HomeController::class, 'terms'])->name('terms');
+
 Route::get('/product', [HomeController::class, 'product'])->name('product');
 Route::get('/special-offers', [HomeController::class, 'specialOffere'])
     ->name('special.offers');

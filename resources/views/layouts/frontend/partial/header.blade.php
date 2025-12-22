@@ -6,7 +6,6 @@
             <div class="col-md-3 align-content-center">
                 <div class="">
 
-
                     <h3 class="mb-0"><a class="col_dark" href="index.html"><img src="{{ asset('User/img/logo.png') }}"
                                 alt="" srcset="" width="180px"></a></h3>
                 </div>

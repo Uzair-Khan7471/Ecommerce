@@ -45,6 +45,12 @@ class HomeController extends Controller
         return view('frontend.about');
     }
 
+    public function terms()
+    {
+
+        return view('frontend.terms');
+    }
+
     public function product(Request $request)
     {
         $query = Product::query()

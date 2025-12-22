@@ -90,3 +90,7 @@ min-height:450px;
  }
 
 
+.list-styled {
+  list-style: disc !important;
+  padding-left: 1.25rem;
+}

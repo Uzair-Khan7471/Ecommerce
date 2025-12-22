@@ -5,8 +5,9 @@
 					<div class="footer_1i">
 						<h3><a class="col_dark" href="index.html"><i class="fa fa-shopping-basket col_yell"></i> Eco
 								Mart</a></h3>
-						<p class="mt-3">Namkand sodales vel online best prices Amazon Check out ethnic wear, formal wear
-							western wear Blood Pressure Rate Monito.</p>
+						<p class="mt-3">Inkwell Impressions is a premier distributor in the promotional products industry, supported by a highly dedicated professional network. We are committed to being your trusted partner, driven by a simple philosophy: our success is defined by yours. 
+We’re here to make sure you look your best.
+</p>
 						<ul class="social-network social-circle mb-0 mt-3">
 							<li><a href="#" class="icoRss" title="Rss"><i class="fa fa-skype"></i></a></li>
 							<li><a href="#" class="icoFacebook" title="Facebook"><i class="fa fa-facebook"></i></a></li>
@@ -41,18 +42,10 @@
 						</div>
 						<div class="footer_1i1 row mt-3">
 							<div class="col-lg-1 col-md-2 col-1">
-								<span class="col_yell fs-5"><i class="fa fa-headphones"></i></span>
-							</div>
-							<div class="col-md-10 col-lg-11 col-11">
-								<p class="mb-0">+(000) 345 67 89</p>
-							</div>
-						</div>
-						<div class="footer_1i1 row mt-3">
-							<div class="col-lg-1 col-md-2 col-1">
 								<span class="col_yell fs-5"><i class="fa fa-envelope"></i></span>
 							</div>
 							<div class="col-md-10 col-lg-11 col-11">
-								<p class="mb-0">info@gmail.com</p>
+								<p class="mb-0">cs@inkwell-impressions.com</p>
 							</div>
 						</div>
 						<div class="footer_1i1 row mt-3">
