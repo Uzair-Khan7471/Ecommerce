@@ -3,8 +3,8 @@
 			<div class="row footer_1 justify-content-between">
 				<div class="col-md-4">
 					<div class="footer_1i">
-						<h3><a class="col_dark" href="index.html"><i class="fa fa-shopping-basket col_yell"></i> Eco
-								Mart</a></h3>
+						<h3><a class="col_dark" href="{{ route('home') }}"><img src="{{ asset('User/img/logo.png') }}"
+                                alt="" srcset="" width="180px"></a></h3>
 						<p class="mt-3">Inkwell Impressions is a premier distributor in the promotional products industry, supported by a highly dedicated professional network. We are committed to being your trusted partner, driven by a simple philosophy: our success is defined by yours. 
 We’re here to make sure you look your best.
 </p>
@@ -19,13 +19,12 @@ We’re here to make sure you look your best.
 				</div>
 				<div class="col-md-2">
 					<div class="footer_1i">
-						<h5 class="fs-6 mb-4">CUSTOMER SERVICE</h5>
+						<h5 class="fs-6 mb-4">Useful Links</h5>
 						<div class="row">
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Help Center</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Returns</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Product Recalls</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="#">Accessibility</a></h6>
-							<h6 class="font_14 fw-normal mb-0 col-md-12 col-6"><a href="#">Contact Us</a></h6>
+							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('home') }}">Home</a></h6>
+							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('about') }}">About Us</a></h6>
+							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('terms') }}">Terms & Condition</a></h6>
+							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('contact') }}">Contact Us</a></h6>
 						</div>
 					</div>
 				</div>

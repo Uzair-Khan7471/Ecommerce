@@ -6,7 +6,7 @@
             <div class="col-md-3 align-content-center">
                 <div class="">
 
-                    <h3 class="mb-0"><a class="col_dark" href="index.html"><img src="{{ asset('User/img/logo.png') }}"
+                    <h3 class="mb-0"><a class="col_dark" href="{{ route('home') }}"><img src="{{ asset('User/img/logo.png') }}"
                                 alt="" srcset="" width="180px"></a></h3>
                 </div>
             </div>
@@ -128,11 +128,11 @@
 
                     <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Info
+            Information
           </a>
           <ul class="dropdown-menu drop_2 drop_cat" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="{{ route('terms') }}"><i class="fa fa-caret-right me-1 col_yell"></i> Terms & Condition</a></li>
-            <li><a class="dropdown-item border-0" href="detail.html"><i class="fa fa-caret-right me-1 col_yell"></i>Credit Card Form</a></li>
+            <li><a class="dropdown-item" href="{{ route('terms') }}"><i class="fa fa-caret-right me-1 col_yell"></i>Terms & Condition</a></li>
+            <li><a class="dropdown-item border-0" href="{{ asset('User/pdf/inkwellimpressions Credit-Card-Form.pdf') }}" download><i class="fa fa-caret-right me-1 col_yell"></i>Credit Card Form</a></li>
           </ul>
         </li>
 
