@@ -14,6 +14,8 @@ use Illuminate\Support\Facades\DB;
 use ZipArchive;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Mail;
+use App\Mail\FreightEstimateMail;
+use Illuminate\Support\Facades\Log;
 class HomeController extends Controller
 {
 
@@ -51,63 +53,56 @@ class HomeController extends Controller
         return view('frontend.terms');
     }
 
-    public function product(Request $request)
-    {
-        $query = Product::query()
-            ->with(['images', 'colors'])
-            ->select('products.*'); // IMPORTANT
+public function product(Request $request)
+{
+    $query = Product::query()
+        ->with(['images', 'colors', 'category'])
+        ->select('products.*');
 
-        // 🔍 Search
-        if ($request->filled('q')) {
-            $query->where('name', 'LIKE', '%' . $request->q . '%');
-        }
-        if ($request->filled('category_id')) {
-            $query->where(function ($q) use ($request) {
-                $q->where('category_id', $request->category_id)
-                    ->orWhereHas('category', function ($q2) use ($request) {
-                        $q2->where('parent_id', $request->category_id);
-                    });
-            });
-        }
-
-        // 🎨 Color filter (OR logic)
-        // 🎨 Color filter (OR logic)
-        if ($request->filled('colors')) {
-
-            $selectedColors = collect(explode(',', $request->colors))
-                ->map(fn($c) => strtolower(trim($c)))
-                ->filter() // remove empty
-                ->unique()
-                ->values()
-                ->toArray();
-
-            if (!empty($selectedColors)) {
-                $query->whereHas('colors', function ($q) use ($selectedColors) {
-                    $q->whereIn(
-                        DB::raw('LOWER(color_name)'),
-                        $selectedColors
-                    );
-                });
-            }
-        }
-
-
-        // ✅ VERY IMPORTANT: remove duplicates
-        $products = $query
-            ->distinct('products.id')
-            ->paginate(9)
-            ->withQueryString();
-
-        // 🎨 distinct colors list
-        $colors = ProductColor::query()
-            ->select('color_name', DB::raw('MIN(color_code) as color_code'))
-            ->groupBy('color_name')
-            ->orderBy('color_name')
-            ->get();
-
-
-        return view('frontend.product', compact('products', 'colors'));
+    // 🔍 Search
+    if ($request->filled('q')) {
+        $query->where('name', 'LIKE', '%' . $request->q . '%');
     }
+
+    // 📂 Category filter (MULTIPLE subcategories)
+    if ($request->filled('categories')) {
+
+        $categoryIds = array_map('intval', $request->categories);
+
+        $query->whereIn('category_id', $categoryIds);
+    }
+
+    // 🎨 Color filter
+    if ($request->filled('colors')) {
+
+        $selectedColors = collect(explode(',', $request->colors))
+            ->map(fn ($c) => strtolower(trim($c)))
+            ->unique()
+            ->toArray();
+
+        $query->whereHas('colors', function ($q) use ($selectedColors) {
+            $q->whereIn(DB::raw('LOWER(color_name)'), $selectedColors);
+        });
+    }
+
+    // ✅ Pagination
+    $products = $query->paginate(9)->withQueryString();
+
+    // 📂 All parent categories with subcategories
+    $categories = Category::with('subcategories')
+        ->whereNull('parent_id')
+        ->get();
+
+    // 🎨 Colors
+    $colors = ProductColor::select('color_name', DB::raw('MIN(color_code) as color_code'))
+        ->groupBy('color_name')
+        ->orderBy('color_name')
+        ->get();
+
+    return view('frontend.product', compact('products', 'categories', 'colors'));
+}
+
+
 
     public function detail($id)
     {
@@ -188,23 +183,133 @@ class HomeController extends Controller
 
         return response()->download($filePath);
     }
+
     public function submitEstimate(Request $request)
     {
+        Log::info('submitEstimate endpoint hit', ['all' => $request->all()]);
+
         $data = $request->validate([
             'quantity' => 'required|integer',
             'country' => 'required|string',
             'state' => 'required|string',
             'zip' => 'required|string',
             'residential' => 'nullable|string',
+            'product_id' => 'required|integer',
+            'user_email' => 'required|email',
         ]);
 
+
         try {
-            Mail::to('mhuzaifa05302@gmail.com')->send(new \App\Mail\FreightEstimateMail($data));
+            Log::info('submitEstimate called', $data);
+
+            // Fetch product with images
+            $product = Product::with('images')->find($data['product_id']);
+
+            if (!$product) {
+                Log::error('Product not found', ['product_id' => $data['product_id']]);
+                return back()->with('error', 'Product not found.');
+            }
+
+            // Add item number
+            $data['item_number'] = $product->item_number ?? 'N/A';
+            $data['user_email'];
+            // ✅ Add item name
+            $data['item_name'] = $product->name ?? 'N/A';
+
+            if (!$product->item_number) {
+                Log::warning('Product item_number is null', ['product_id' => $product->id]);
+            }
+
+            // Get first product image
+            $thumbnailPath = $product->images->first()?->image_path;
+
+            if (!$thumbnailPath) {
+                Log::warning('Thumbnail path is null', ['product_id' => $product->id]);
+            }
+
+            Log::info('Sending freight email', [
+                'product_id' => $product->id,
+                'item_number' => $data['item_number'],
+                'thumbnailPath' => $thumbnailPath,
+            ]);
+
+            Mail::to('mhuzaifa05302@gmail.com')
+                ->send(new FreightEstimateMail($data, $thumbnailPath));
+
+            Log::info('Freight email sent successfully');
 
             return back()->with('success', 'Freight estimate request sent successfully!');
         } catch (\Exception $e) {
-            \Log::error('Freight email failed: ' . $e->getMessage());
+            Log::error('Freight email failed', [
+                'error' => $e->getMessage(),
+                'trace' => $e->getTraceAsString(),
+            ]);
+
             return back()->with('error', 'Failed to send email.');
         }
     }
+
+    public function downloadSingleTemplate($colorId)
+    {
+        $color = ProductColor::findOrFail($colorId);
+
+        if (!$color->color_template_pdf) {
+            abort(404, 'Template not found');
+        }
+
+        $filePath = storage_path('app/public/' . $color->color_template_pdf);
+
+        if (!file_exists($filePath)) {
+            abort(404, 'File not found');
+        }
+
+        return response()->download($filePath);
+    }
+    public function downloadAllTemplates($productId)
+    {
+        $product = Product::with('colors')->findOrFail($productId);
+
+        $zip = new \ZipArchive;
+        $zipName = 'product-' . $product->id . '-color-templates.zip';
+        $zipPath = storage_path('app/public/' . $zipName);
+
+        if ($zip->open($zipPath, \ZipArchive::CREATE | \ZipArchive::OVERWRITE)) {
+
+            foreach ($product->colors as $color) {
+                if (!$color->color_template_pdf)
+                    continue;
+
+                $filePath = storage_path('app/public/' . $color->color_template_pdf);
+
+                if (file_exists($filePath)) {
+                    $zip->addFile(
+                        $filePath,
+                        $color->color_name . '.pdf'
+                    );
+                }
+            }
+
+            $zip->close();
+        }
+
+        return response()->download($zipPath)->deleteFileAfterSend(true);
+    }
+    public function downloadBwTemplate($productId)
+    {
+        $product = Product::findOrFail($productId);
+
+        if (!$product->bw_template_pdf) {
+            abort(404, 'Black & White template not found');
+        }
+
+        $filePath = storage_path('app/public/' . $product->bw_template_pdf);
+
+        if (!file_exists($filePath)) {
+            abort(404, 'File not found');
+        }
+
+        return response()->download($filePath);
+    }
+
+
 }

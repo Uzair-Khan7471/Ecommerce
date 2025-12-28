@@ -43,7 +43,7 @@
 		</div>
 	</section>
 
-	<section id="contact_o" class="pt-4 pb-4">
+	<section id="contact_o" class="py-5 my-5">
 		<div class="container-xl">
 			<div class="row prod_1 mb-4 text-center">
 				<div class="col-md-12">
@@ -140,32 +140,6 @@
 
 				</form>
 
-			</div>
-		</div>
-	</section>
-
-	<section id="subs" class="pt-5 pb-5 bg_blue">
-		<div class="container-xl">
-			<div class="row subs_1">
-				<div class="col-md-6">
-					<div class="subs_1l">
-						<span class="d-inline-block col_yell font_50 float-start me-3"><i
-								class="fa fa-envelope-o"></i></span>
-						<h4 class="text-white">Newsletter & Get Updates</h4>
-						<p class="mb-0 text-light">Sign up for our newsletter to get up-to-date from us</p>
-					</div>
-				</div>
-				<div class="col-md-6">
-					<div class="subs_1r">
-						<div class="input-group p-2">
-							<input type="text" class="form-control border-0 bg-transparent" placeholder="Enter Your Email">
-							<span class="input-group-btn">
-								<button class="btn btn-primary bg_yell border-0 fs-6" type="button">
-									SUBSCRIBE </button>
-							</span>
-						</div>
-					</div>
-				</div>
 			</div>
 		</div>
 	</section>

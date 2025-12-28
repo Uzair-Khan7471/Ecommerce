@@ -191,6 +191,111 @@
 </div>
 </section>
 
+
+<section id="categories-swiper" class="py-3 bg-light mt-5">
+    <div class="container-xl position-relative">
+
+        <div class="d-flex align-items-center justify-content-between mb-2">
+            <h6 class="mb-0">Featured Categories</h6>
+            <div class="d-none d-md-flex gap-2">
+                <button class="btn btn-sm btn-outline-secondary cat-prev" type="button">
+                    <i class="fa fa-chevron-left"></i>
+                </button>
+                <button class="btn btn-sm btn-outline-secondary cat-next" type="button">
+                    <i class="fa fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="cat-swiper-track" id="catSwiperTrack">
+
+            <!-- Drinkware -->
+            <a href="{{ route('product', ['category' => 'Drinkware']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-drinkware-64.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Drinkware</div>
+            </a>
+
+            <!-- Glassware -->
+            <a href="{{ route('product', ['category' => 'Glassware']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-glass-50.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Glassware</div>
+            </a>
+
+            <!-- Bags & Backpacks -->
+            <a href="{{ route('product', ['category' => 'Bags & Backpacks']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-bags-60.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Bags &amp; Backpacks</div>
+            </a>
+
+            <!-- Office & Writing -->
+            <a href="{{ route('product', ['category' => 'Office & Writing']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-office-70.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Office &amp; Writing</div>
+            </a>
+
+            <!-- Clothing & Apparel -->
+            <a href="{{ route('product', ['category' => 'Clothing & Apparel']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-suit-48.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Clothing &amp; Apparel</div>
+            </a>
+
+            <!-- Technology -->
+            <a href="{{ route('product', ['category' => 'Technology']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-technology-50 (1).png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Technology</div>
+            </a>
+
+            <!-- Outdoor & Leisure -->
+            <a href="{{ route('product', ['category' => 'Outdoor & Leisure']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-outdoor-60.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Outdoor &amp; Leisure</div>
+            </a>
+
+            <!-- Home & Auto -->
+            <a href="{{ route('product', ['category' => 'Home & Auto']) }}"
+               class="cat-card text-center text-decoration-none">
+                <div class="cat-image">
+                    <img src="{{ asset('User/img/icons8-home-100.png') }}" class="img-fluid">
+                </div>
+                <div class="cat-label">Home &amp; Auto</div>
+            </a>
+
+        </div>
+
+        <div class="d-flex d-md-none justify-content-center gap-2 mt-2">
+            <button class="btn btn-sm btn-outline-secondary cat-prev">
+                <i class="fa fa-chevron-left"></i>
+            </button>
+            <button class="btn btn-sm btn-outline-secondary cat-next">
+                <i class="fa fa-chevron-right"></i>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
 	<!-- <section id="categories-swiper" class="pt-2 pb-2 bg-light">
 		<div class="container-xl position-relative">
 
@@ -318,6 +423,12 @@
 													@endif
 												</div>
 
+												<div class="prod_2i3 clearfix position-relative w-100 text-center">
+				<h6 class="bg_yell d-inline-block pt-2 pb-2 font_14 text-white ps-3 pe-3">
+					{{ $product->item_size }}
+				</h6>
+			</div>
+
 												<h6 class="mt-3 font_14 fs-5 text-start">
 													<a href="{{ route('detail', $product->id) }}">
 														{{ $product->name }}
@@ -326,8 +437,10 @@
 
 												 <h6 class="font_13 text-start">
                         <a class="col_light fs-6" href="{{ route('detail', $product->id) }}">
-                            {{ $product->item_size }}
+                           {{ Str::limit($product->description, 50) }}
                         </a>
+
+						
                     </h6>
 
 												<!-- PRICE SECTION -->
@@ -409,6 +522,11 @@
                 <!-- PRODUCT TITLE, SIZE, PRICE -->
                 <div class="prod_2i2 pt-4 pb-4 ps-3 pe-3 clearfix text-start">
 
+				<div class="prod_2i3 clearfix position-relative w-100 text-center">
+				<h6 class="bg_yell d-inline-block pt-2 pb-2 font_14 text-white ps-3 pe-3">
+					{{ $product->item_size }}
+				</h6>
+			</div>
                     <h6>
                         <a href="{{ route('detail', $product->id) }}" class="fs-5">
                             {{ $product->name }}
@@ -417,7 +535,7 @@
 
                     <h6 class="font_13">
                         <a class="col_light fs-6" href="{{ route('detail', $product->id) }}">
-                            {{ $product->item_size }}
+                            {{ Str::limit($product->description, 50) }}
                         </a>
                     </h6>
 <!-- 

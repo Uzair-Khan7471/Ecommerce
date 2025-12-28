@@ -542,31 +542,6 @@ $usStates = [
                             </div>
                     </section>
 
-                    <section id="subs" class="pt-5 pb-5 bg_blue">
-                        <div class="container-xl">
-                            <div class="row subs_1">
-                                <div class="col-md-6">
-                                    <div class="subs_1l">
-                                        <span class="d-inline-block col_yell font_50 float-start me-3"><i
-                                                class="fa fa-envelope-o"></i></span>
-                                        <h4 class="text-white">Newsletter & Get Updates</h4>
-                                        <p class="mb-0 text-light">Sign up for our newsletter to get up-to-date from us</p>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="subs_1r">
-                                        <div class="input-group p-2">
-                                            <input type="text" class="form-control border-0 bg-transparent" placeholder="Enter Your Email">
-                                            <span class="input-group-btn">
-                                                <button class="btn btn-primary bg_yell border-0 fs-6" type="button">
-                                                    SUBSCRIBE </button>
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
 
                     {{-- JS to activate first tab --}}
                     <script>
@@ -656,31 +631,75 @@ $usStates = [
 
 
 
-    <!-- Template Modal -->
+     <!-- Template Modal -->
     <div class="modal fade" id="templateModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered">
             <div class="modal-content">
 
                 <!-- Header -->
                 <div class="modal-header bg-primary text-white">
-                    <h5 class="modal-title">Template</h5>
+                    <h5 class="modal-title">Templates</h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                 </div>
 
                 <!-- Body -->
                 <div class="modal-body p-0">
-                    <table class="table table-bordered mb-0 text-center align-middle">
-                        <thead class="table-light">
+                    <table class="table table-bordered mb-0">
+                        <thead>
                             <tr>
-                                <th>Color Swatch</th>
-                                <th>Black &amp; White</th>
+                                <th>Template</th>
+                                <th class="text-center">Download</th>
                             </tr>
                         </thead>
+
                         <tbody>
-                            <tr>
-                                <td>&nbsp;</td>
-                                <td>&nbsp;</td>
+                            {{-- COLOR TEMPLATES --}}
+                            @foreach($product->colors as $color)
+                                <tr>
+                                    <td class="align-middle">
+                                        <img src="{{ asset('storage/' . $color->color_image) }}" width=" 40" height="40"
+                                            style="border:1px solid #ddd">
+                                        <strong class=" ms-2">{{ $color->color_name }}</strong>
+                                    </td>
+
+                                    <td class="text-center">
+                                        @if($color->color_template_pdf)
+                                            <a href="{{ route('template.single', $color->id) }}"
+                                                class="btn btn-sm btn-outline-primary">
+                                                <i class="fa fa-download"></i>
+                                            </a>
+                                        @else
+                                            <span class="text-muted">N/A</span>
+                                        @endif
+                                    </td>
+                                </tr>
+                            @endforeach
+
+                            {{-- BLACK & WHITE TEMPLATE --}}
+                            <tr class="table-light">
+                                <td>
+                                    <strong>Black & White Template</strong>
+                                </td>
+                                <td class="text-center">
+                                    @if($product->bw_template_pdf)
+                                        <a href="{{ route('template.bw', $product->id) }}" class="btn btn-sm btn-outline-dark">
+                                            <i class="fa fa-download"></i>
+                                        </a>
+                                    @else
+                                        <span class="text-muted">N/A</span>
+                                    @endif
+                                </td>
                             </tr>
+
+                            {{-- DOWNLOAD ALL --}}
+                            <tr>
+                                <td colspan="2" class="text-center">
+                                    <a href="{{ route('template.all', $product->id) }}" class="btn btn-success">
+                                        Download All Color Templates (ZIP)
+                                    </a>
+                                </td>
+                            </tr>
+
                         </tbody>
                     </table>
                 </div>

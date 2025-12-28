@@ -67,7 +67,7 @@
 <section id="header" class="bg_light">
     <nav class="navbar navbar-expand-md navbar-light pt-0 pb-0" id="navbar_sticky">
         <div class="container-fluid">
-            <a class="col_dark navbar-brand" href="{{ route('home') }}"><img src="img/logo.png" alt="" srcset=""
+            <a class="col_dark navbar-brand" href="{{ route('home') }}"><img src="{{ asset('User/img/logo.png') }}" alt="" srcset=""
                     width="160px"></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
@@ -136,9 +136,8 @@
           </ul>
         </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="{{ route('contact') }}">Contact</a>
-                    </li>
+                   <a class="nav-link" href="{{ route('contact.create') }}">Contact</a>
+
                     <!-- 		
 		
 		<li class="nav-item item_last">
@@ -147,6 +146,9 @@
 
                 </ul>
                 <div class="ms-auto">
+
+
+                
                     <a class="btn bg_yell text-white" href="contact.html">Sales Flyer</a>
                 </div>
             </div>

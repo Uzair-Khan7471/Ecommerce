@@ -105,9 +105,14 @@ Route::get('/special-offers', [HomeController::class, 'specialOffere'])
     ->name('special.offers');
 
 
-Route::get('/dashboard/contact', [ContactController::class, 'index'])->name('contact');
+// FRONTEND
 Route::get('/contact', [ContactController::class, 'create'])->name('contact.create');
 Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
+
+// DASHBOARD / ADMIN
+Route::get('/dashboard/contact', [ContactController::class, 'index'])->name('dashboard.contact.index');
+
+
 Route::get(
     '/product/{id}/download-images',
     [HomeController::class, 'downloadAllImages']
@@ -118,4 +123,15 @@ Route::get('/image/download/{id}', [HomeController::class, 'downloadSingleImage'
 
 Route::post('/freight/submit', [HomeController::class, 'submitEstimate'])->name('freight.submit');
 
+
+Route::get('/template/color/{color}/download', [HomeController::class, 'downloadSingleTemplate'])
+    ->name('template.single');
+
+Route::get('/template/product/{product}/download-all', [HomeController::class, 'downloadAllTemplates'])
+    ->name('template.all');
+
+Route::get('/template/product/{product}/bw', [HomeController::class, 'downloadBwTemplate'])
+    ->name('template.bw');
+
+    
 require __DIR__ . '/auth.php';

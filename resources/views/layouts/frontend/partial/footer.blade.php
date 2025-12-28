@@ -24,7 +24,7 @@ We’re here to make sure you look your best.
 							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('home') }}">Home</a></h6>
 							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('about') }}">About Us</a></h6>
 							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('terms') }}">Terms & Condition</a></h6>
-							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('contact') }}">Contact Us</a></h6>
+							<h6 class="font_14 fw-normal mb-3 col-md-12 col-6"><a href="{{ route('contact.create') }}">Contact Us</a></h6>
 						</div>
 					</div>
 				</div>
@@ -56,17 +56,6 @@ We’re here to make sure you look your best.
 							</div>
 						</div>
 					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section id="footer_b" class="bg_blue">
-		<div class="container-xl">
-			<div class="row footer_b1 text-center">
-				<div class="col-md-12">
-					<p class="mb-0 text-light"> 2013 Your Website Name. All Rights Reserved | Design by <a
-							class="col_yell fw-bold" href="http://www.templateonweb.com">TemplateOnWeb</a></p>
 				</div>
 			</div>
 		</div>

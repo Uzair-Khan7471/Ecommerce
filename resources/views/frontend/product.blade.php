@@ -24,6 +24,37 @@
 				<div class="col-md-12 col-lg-3">
 
 					<div class="prod_pg1l">
+
+					<!-- <form method="GET" action="{{ route('product') }}">
+    
+    @foreach ($categories as $category)
+        <div class="mb-2 fw-bold">
+            {{ $category->name }}
+        </div>
+
+        @foreach ($category->subcategories as $sub)
+            <div class="form-check ms-3">
+                <input class="form-check-input"
+                       type="checkbox"
+                       name="categories[]"
+                       value="{{ $sub->id }}"
+                       id="cat_{{ $sub->id }}"
+                       {{ in_array($sub->id, request()->categories ?? []) ? 'checked' : '' }}>
+
+                <label class="form-check-label" for="cat_{{ $sub->id }}">
+                    {{ $sub->name }}
+                </label>
+            </div>
+        @endforeach
+    @endforeach
+
+    <button type="submit" class="btn btn-primary btn-sm mt-3">
+        Apply Filter
+    </button>
+</form> -->
+
+
+
 						<div class="prod_pg1l1 bg-white p-4">
 							<h6 class="mb-3">COLORS</h6>
 							<form id="filterForm">
@@ -157,31 +188,6 @@
 		</div>
 	</section>
 
-	<section id="subs" class="pt-5 pb-5 bg_blue">
-		<div class="container-xl">
-			<div class="row subs_1">
-				<div class="col-md-6">
-					<div class="subs_1l">
-						<span class="d-inline-block col_yell font_50 float-start me-3"><i
-								class="fa fa-envelope-o"></i></span>
-						<h4 class="text-white">Newsletter & Get Updates</h4>
-						<p class="mb-0 text-light">Sign up for our newsletter to get up-to-date from us</p>
-					</div>
-				</div>
-				<div class="col-md-6">
-					<div class="subs_1r">
-						<div class="input-group p-2">
-							<input type="text" class="form-control border-0 bg-transparent" placeholder="Enter Your Email">
-							<span class="input-group-btn">
-								<button class="btn btn-primary bg_yell border-0 fs-6" type="button">
-									SUBSCRIBE </button>
-							</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
 
 	<script>
 		document.querySelectorAll('.color-checkbox').forEach(cb => {
