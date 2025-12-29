@@ -656,6 +656,27 @@
 
 			<div class="swiper testimonials-swiper">
 				<div class="swiper-wrapper">
+
+				<div class="swiper-slide">
+						<div class="testimonial-card p-4" style="height:290px;">
+							<h5 class="mb-2 fw-bold">Great Service</h5>
+							<p class="mb-0">The customer service team deserves a standing ovation. I had a small query regarding setup, and the representative I spoke with was exceptionally knowledgeable, friendly, and patient. They resolved my issue within minutes, going above and beyond to ensure I was completely satisfied. Their prompt, professional, and genuinely helpful attitude made the entire purchase experience smooth and stress-free. Outstanding support is hard to come by, and this company has mastered it.</p>
+						</div>
+						<div class="d-flex align-items-center mt-4">
+							<img src="{{ asset('User/img/Lisa.webp') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<div class="flex-grow-1">
+								<h6 class="mb-0 fw-bold">Lisa Brownie</h6>
+								<div class="mt-1 text-warning">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+						</div>
+					</div>
+					
 					<div class="swiper-slide">
 						<div class="testimonial-card p-4" style="height:290px;">
 							<h5 class="mb-2 fw-bold">Great Product</h5>
@@ -678,13 +699,13 @@
 
 					<div class="swiper-slide">
 						<div class="testimonial-card p-4" style="height:290px;">
-							<h5 class="mb-2 fw-bold">Great Service</h5>
-							<p class="mb-0">The customer service team deserves a standing ovation. I had a small query regarding setup, and the representative I spoke with was exceptionally knowledgeable, friendly, and patient. They resolved my issue within minutes, going above and beyond to ensure I was completely satisfied. Their prompt, professional, and genuinely helpful attitude made the entire purchase experience smooth and stress-free. Outstanding support is hard to come by, and this company has mastered it.</p>
+							<h5 class="mb-2 fw-bold">Commitment</h5>
+							<p class="mb-0">We recently received our order, and I felt compelled to share how impressed we are with the entire delivery process. In an industry where timelines often slip, Inkwell Impressions demonstrated remarkable commitment to their delivery promise.</p>
 						</div>
 						<div class="d-flex align-items-center mt-4">
-							<img src="{{ asset('User/img/Lisa.webp') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
+							<img src="{{ asset('User/img/John.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
 							<div class="flex-grow-1">
-								<h6 class="mb-0 fw-bold">Lisa Brownie</h6>
+								<h6 class="mb-0 fw-bold">John Kelly</h6>
 								<div class="mt-1 text-warning">
 									<i class="fa fa-star"></i>
 									<i class="fa fa-star"></i>
@@ -695,6 +716,8 @@
 							</div>
 						</div>
 					</div>
+
+					
 
 					<div class="swiper-slide">
 						<div class="testimonial-card p-4" style="height:290px;">
@@ -715,27 +738,7 @@
 							</div>
 						</div>
 					</div>
-
-
-					<div class="swiper-slide">
-						<div class="testimonial-card p-4" style="height:290px;">
-							<h5 class="mb-2 fw-bold">Commitment</h5>
-							<p class="mb-0">We recently received our order, and I felt compelled to share how impressed we are with the entire delivery process. In an industry where timelines often slip, Inkwell Impressions demonstrated remarkable commitment to their delivery promise.</p>
-						</div>
-						<div class="d-flex align-items-center mt-4">
-							<img src="{{ asset('User/img/John.jpg') }}" alt="Adam Stoung" class="rounded-circle me-3 testimonial-avatar">
-							<div class="flex-grow-1">
-								<h6 class="mb-0 fw-bold">John Kelly</h6>
-								<div class="mt-1 text-warning">
-									<i class="fa fa-star"></i>
-									<i class="fa fa-star"></i>
-									<i class="fa fa-star"></i>
-									<i class="fa fa-star"></i>
-									<i class="fa fa-star"></i>
-								</div>
-							</div>
-						</div>
-					</div>
+					
 				</div>
 
 				<div class="swiper-pagination d-md-none"></div>

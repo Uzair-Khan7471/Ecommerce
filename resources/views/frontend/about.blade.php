@@ -39,30 +39,30 @@
 	 <p class="mt-3 fs-6"><span class="fw-bold">Free Rush Service:</span> Take advantage of our <span class="fw-bold">24-hour rush service at no cost</span> (when available).</p>
 	 <p class="mt-3 fs-6">We’re proud of our superior service, as proven by our consecutive <span class="fw-bold">A+ ratings with SAGE and 5 STARS with ASI!</span></p>
 	 <hr>
-	 <div class="about_pg_1ri row mt-4 mb-5">
+	 <div class="about_pg_1ri row mt-4 mb-5 about-gradient">
 	  <div class="col-md-3 col-3">
 	   <div class="about_pg_1ri1">
 	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-file-archive-o"></i></span> -->
-		 <h3 class="mb-0">886+ <br> <span class="font_14 col_light span_2">Projects</span></h3>
+		<h3 class="mb-0 text-white"><span class="counter" data-target="886">0</span>+ <br> <span class="font_14 col_light span_2 text-white">Projects</span></h3>
 	   </div>
 	  </div>
 	  <div class="col-md-3 col-3">
 	   <div class="about_pg_1ri1">
 	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-money"></i></span> -->
-		 <h3 class="mb-0">799+ <br> <span class="font_14 col_light span_2">Customers</span></h3>
+<h3 class="mb-0 text-white"><span class="counter" data-target="799">0</span>+ <br> <span class="font_14 col_light span_2 text-white">Customers</span></h3>
 	   </div>
 	  </div>
 	  <div class="col-md-3 col-3">
 	   <div class="about_pg_1ri1">
 	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-trophy"></i></span> -->
-		 <h3 class="mb-0">100+ <br> <span class="font_14 col_light span_2">Products</span></h3>
+<h3 class="mb-0 text-white"><span class="counter" data-target="100">0</span>+ <br> <span class="font_14 col_light span_2 text-white">Products</span></h3>
 	   </div>
 	  </div>
 	  
 	  <div class="col-md-3 col-3">
 	   <div class="about_pg_1ri1">
 	    <!-- <span class="col_light fs-1 float-start me-3 span_1"><i class="fa fa-trophy"></i></span> -->
-		 <h3 class="mb-0">75+ <br> <span class="font_14 col_light span_2">Employees</span></h3>
+<h3 class="mb-0 text-white"><span class="counter" data-target="75">0</span>+ <br> <span class="font_14 col_light span_2 text-white">Employees</span></h3>
 	   </div>
 	  </div>
 	 </div>
@@ -126,4 +126,54 @@
 			}
 		}
 	</script>
+
+	<script>
+  // Animated counters for About page metrics
+  (function () {
+    var counters = document.querySelectorAll('.about_pg_1ri .counter');
+    if (!counters.length) return;
+
+    function animateCounter(el) {
+      var target = parseInt(el.getAttribute('data-target'), 10) || 0;
+      var duration = 1200; // total animation time in ms
+      var start = 0;
+      var startTime = null;
+
+      function step(timestamp) {
+        if (!startTime) startTime = timestamp;
+        var progress = Math.min((timestamp - startTime) / duration, 1);
+        // easeOutQuad for a smooth finish
+        var eased = 1 - (1 - progress) * (1 - progress);
+        var value = Math.floor(eased * (target - start) + start);
+        el.textContent = value.toString();
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = target.toString();
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    // Trigger once when counters enter the viewport
+    var seen = new WeakSet();
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && !seen.has(entry.target)) {
+            seen.add(entry.target);
+            animateCounter(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+
+      counters.forEach(function (c) { io.observe(c); });
+    } else {
+      // Fallback: animate immediately
+      counters.forEach(animateCounter);
+    }
+  })();
+</script>
+
 @endsection

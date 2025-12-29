@@ -36,7 +36,7 @@ We’re here to make sure you look your best.
 								<span class="col_yell fs-5"><i class="fa fa-map-marker"></i></span>
 							</div>
 							<div class="col-md-10 col-lg-11 col-11">
-								<p class="mb-0">Z793 STower Suat, Suite 26 Knockland, DB 8513 United Kingdom</p>
+								<p class="mb-0">TBD</p>
 							</div>
 						</div>
 						<div class="footer_1i1 row mt-3">
@@ -52,7 +52,7 @@ We’re here to make sure you look your best.
 								<span class="col_yell fs-5"><i class="fa fa-phone"></i></span>
 							</div>
 							<div class="col-md-10 col-lg-11 col-11">
-								<p class="mb-0">+(000) 345 67 89</p>
+								<p class="mb-0">TBD</p>
 							</div>
 						</div>
 					</div>

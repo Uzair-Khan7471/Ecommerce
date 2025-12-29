@@ -505,3 +505,8 @@ Licence: <a href="https://www.templateonweb.com/license">Website Template Licenc
 .swiper-button-prev{
     color: #252062!important;
 }
+
+
+ .about-gradient {
+    background: linear-gradient(to right, #ff0000 0%, #0000ff 100%);
+  }

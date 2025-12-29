@@ -65,7 +65,7 @@
                     </a>
                 </li>
                 <li class="nav-item {{ request()->is('dashboard/contact') ? 'active' : '' }}">
-                    <a href="{{ route('contact') }}" class="nav-link">
+                    <a href="{{ route('dashboard.contact.index') }}" class="nav-link">
                         <span class="pcoded-micon"><i class="feather icon-mail"></i></span>
                         <span class="pcoded-mtext">Contact</span>
                     </a>

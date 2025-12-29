@@ -272,7 +272,7 @@ $usStates = [
                 </div>
                 <div class="col-md-7">
                     <div class="detail_1r">
-                        <h6 class="d-inline-block bg_yell text-white font_12 ps-3 pe-3 pt-2 pb-2 rounded-1">{{ $product->item_number }}</h6>
+                        <h6 class="d-inline-block bg_yell text-white font_12 ps-3 pe-3 pt-2 pb-2 rounded-1 fs-5">{{ $product->item_number }}</h6>
                         <h4 class="mt-2">{{ $product->name }}</h4>
                         <div class="container my-3">
                             <div class="row text-center border">
